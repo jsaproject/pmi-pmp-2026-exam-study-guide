@@ -158,7 +158,7 @@ After multiple sprints without a unifying objective, the team loses sight of the
 
 - **Full online study guide & flashcards:** [PMP Study Guide on PassIT](https://passitstudy.com/en/guides/pmi_pmp/)
 - **5 more explained exam questions:** [PMP Free Exam Questions](https://passitstudy.com/en/certifications/pmi_pmp/practice/)
-- **Free 20-question timed mock (no sign-up):** [Start free PMP mock exam](https://passitstudy.com/en/demo/pmi_pmp/#demo)
+- **Free 20-question timed mock (no sign-up):** [Start free PMP practice exam](https://passitstudy.com/en/exam/pmi_pmp/)
 - **Complete bank (1,565 explained questions, 120 flashcards, 75 cheat-sheet cards, 3 guide chapters, €2.99 one-time, no subscription):** [PMP Certification Pack](https://passitstudy.com/en/certifications/pmi_pmp/)
 
 ## Disclaimer
